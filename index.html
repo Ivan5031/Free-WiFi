@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>Wyndra Wi-Fi — Вход</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel auth-panel">
+      <div class="brand"><div class="brand-icon">W</div><span>WYNDRA <b>WI-FI</b></span></div>
+      <div class="eyebrow">ГОСТЕВАЯ СЕТЬ</div>
+      <h1>Добро пожаловать</h1>
+      <p class="muted">Заполните данные, чтобы продолжить подключение к сети.</p>
+      <form id="resident-form" class="form">
+        <label>Имя<input name="firstName" autocomplete="given-name" placeholder="Введите имя" required maxlength="60"></label>
+        <label>Фамилия<input name="lastName" autocomplete="family-name" placeholder="Введите фамилию" required maxlength="60"></label>
+        <label>Квартира<input name="apartment" inputmode="numeric" type="number" min="1" max="9999" placeholder="Номер квартиры" required></label>
+        <fieldset><legend>Подъезд</legend><div class="choices">
+          <label class="choice"><input type="radio" name="entrance" value="1" checked><span>1</span></label>
+          <label class="choice"><input type="radio" name="entrance" value="2"><span>2</span></label>
+        </div></fieldset>
+        <button class="primary" type="submit">Продолжить <span>→</span></button>
+      </form>
+      <p class="fine">Продолжая, вы подтверждаете, что данные указаны верно.</p>
+    </section>
+    <footer>Wyndra Wi-Fi <span>•</span> Безопасное подключение</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d18"><title>Wyndra Wi-Fi — Проверка</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="shell"><section class="panel auth-panel">
+  <a class="back" href="index.html">← Назад</a>
+  <div class="brand"><div class="brand-icon">W</div><span>WYNDRA <b>WI-FI</b></span></div>
+  <div class="eyebrow">ДОПОЛНИТЕЛЬНАЯ ПРОВЕРКА</div><h1>Подтвердите доступ</h1>
+  <p class="muted">Для указанной квартиры требуется дополнительный пароль.</p>
+  <form id="apartment-password-form" class="form">
+    <label>Пароль<input name="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required></label>
+    <p id="password-error" class="error" hidden>Не удалось подтвердить пароль. Проверьте данные.</p>
+    <button class="primary" type="submit">Подтвердить <span>→</span></button>
+  </form>
+  <p class="fine">После проверки откроется следующий этап подключения.</p>
+</section><footer>Wyndra Wi-Fi <span>•</span> Безопасное подключение</footer></main><script src="app.js"></script></body></html>
