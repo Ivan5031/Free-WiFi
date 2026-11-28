@@ -32,11 +32,11 @@ Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return json({ error: "Method not allowed" }, 405);
 
   try {
-    const expectedHash = Deno.env.get("APARTMENT_46_PASSWORD_HASH");
+    const expectedPassword = Deno.env.get("APARTMENT_46_PASSWORD");
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
 
-    if (!expectedHash || !supabaseUrl || !serviceRoleKey) {
+    if (!expectedPassword || !supabaseUrl || !serviceRoleKey) {
       console.error("Missing required function secrets");
       return json({ error: "Сервис временно не настроен. Обратитесь к администратору." }, 500);
     }
@@ -53,8 +53,7 @@ Deno.serve(async (req: Request) => {
       return json({ error: "Проверьте заполнение полей." }, 400);
     }
 
-    const actualHash = await sha256Hex(password);
-    if (!safeEqual(actualHash, expectedHash.trim().toLowerCase())) {
+    if (!safeEqual(password, expectedPassword)) {
       return json({ error: "Неверный дополнительный пароль квартиры №46." }, 403);
     }
 
