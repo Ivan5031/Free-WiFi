@@ -61,7 +61,7 @@ $("residentForm").addEventListener("submit", async event => {
     });
     if (error) throw error;
     if (!data?.success) throw new Error(data?.error || "Не удалось отправить заявку.");
-    message("residentStatus", "Заявка отправлена! Ожидайте подтверждения администратора.", true);
+    message("residentStatus", "Регистрация завершена! Вы автоматически добавлены в список доступа.", true);
     $("residentForm").reset();
     $("apt46").classList.add("hidden");
     $("aptPassword").required = false;
@@ -91,7 +91,7 @@ $("guestForm").addEventListener("submit", async event => {
     });
     if (error) throw error;
     if (!data?.success) throw new Error(data?.error || "Не удалось отправить заявку.");
-    message("guestStatus", "Готово! Ваш номер передан администратору.", true);
+    message("guestStatus", "Регистрация завершена! Вы автоматически добавлены в список гостей.", true);
     $("guestForm").reset();
   } catch (error) {
     message("guestStatus", error.message || "Не удалось отправить номер. Попробуйте ещё раз.");
