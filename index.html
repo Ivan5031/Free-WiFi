@@ -2,7 +2,7 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d14"><title>Free WiFi</title><link rel="stylesheet" href="style.css"></head>
 <body><main class="wrap"><section class="panel">
 <header class="brand"><div class="mark">⌁</div><h1>Free WiFi</h1><p>Бесплатный Wi-Fi для жильцов и гостей</p></header>
-<div id="home" class="choice"><button class="btn" onclick="show('resident')">⌂　Я жилец</button><button class="btn secondary" onclick="show('guest')">♙　Я гость</button></div>
+<div id="home" class="choice"><button class="btn" onclick="show('resident')">⌂　Я житель этого дома</button><button class="btn secondary" onclick="show('guest')">♙　Я гость</button></div>
 <section id="resident" class="hidden"><a class="toplink" href="#" onclick="show('home');return false">← Назад</a><h2>Регистрация жильца</h2><form id="residentForm" class="stack">
 <div class="grid"><div><label for="first">Имя</label><input id="first" maxlength="60" required autocomplete="given-name"></div><div><label for="last">Фамилия</label><input id="last" maxlength="60" required autocomplete="family-name"></div></div>
 <div class="grid"><div><label for="apt">Номер квартиры</label><input id="apt" type="number" min="1" max="9999" required></div><div><label for="entrance">Подъезд</label><select id="entrance" required><option value="1">Подъезд 1</option><option value="2">Подъезд 2</option></select></div></div>
